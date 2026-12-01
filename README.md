@@ -134,6 +134,3 @@ A VLAN 10 (Alunos) contém Fa0/1 e a VLAN 20 (Visitantes) contém Fa0/2:
 * `ping 192.168.1.3` (PC2, VLAN 10, outro switch): **falha**, porque os uplinks ainda não são trunk e não transportam a VLAN 10. Isso é resolvido na Avaliação 07.
 
 ![ping PC1](evidencias/ping-pc1-isolamento.jpg)
-
-## 8. Conclusão
-As VLANs 10 (Alunos) e 20 (Visitantes) foram criadas e nomeadas nos quatro switches de acesso. As portas ímpares foram associadas à VLAN 10 e as pares à VLAN 20. Os testes confirmam o isolamento entre as VLANs. A comunicação entre switches diferentes depende da configuração de trunks, feita na próxima atividade.
